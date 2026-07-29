@@ -1,0 +1,14 @@
+# Datasets
+datasets/
+
+# Trained Models
+models/
+
+# Python
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+# Virtual Environment
+venv/
+.env
